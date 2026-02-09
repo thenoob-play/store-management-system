@@ -18,7 +18,7 @@ def Mostra_cliente(parent , cliente):
     
 def MostrarTabla_encabezado(parent, producto , cliente):
 
-    # 🔥 LIMPIAR SI YA EXISTE
+     
     for widget in parent.winfo_children():
         if isinstance(widget, ctk.CTkFrame) and widget.winfo_x() == 50:
             widget.destroy()
